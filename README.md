@@ -106,7 +106,7 @@ See `docs/firmware-guide.md` for serial commands and what each env does.
 2. Open serial monitor at 115200 baud
 3. Type `s` → staged power-up starts; wait for all 4 inverters to show mains=6
 4. Type `b` → blades ON at 200 RPM
-5. Type `1500` → wheels at 1500 motor RPM (~50 wheel RPM, gearbox ratio 30:1)
+5. Type `3000` → wheels at 3000 motor RPM (~100 wheel RPM); tested on-ground operating speed
 6. Type `x` → stop motors; type `q` → stop streaming
 
 ---
