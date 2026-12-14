@@ -31,7 +31,7 @@ Used for all Phase 3 testing including road driving. No Wi-Fi, no ignition/E-sto
 |---------|--------|
 | `s` | Start RPDO streaming; begin staged 2→4→6 power-up |
 | `p` | Toggle pot (handle) control: left handle → left wheel, right handle → right wheel |
-| `b` | Blades ON at 200 RPM (both INV1 and INV2) |
+| `b` | Blades ON at 5000 RPM (both INV1 and INV2) |
 | `B` | Blades OFF |
 | `<rpm>` | Command all wheel inverters at this RPM (e.g. `1500`) |
 | `x` | Stop all motors; streaming continues (contactor stays closed) |
@@ -99,7 +99,7 @@ Arduino pin assignments and handle ADC calibration. The right handle (A0) calibr
 2. Open serial monitor at 115200 baud
 3. Turn on battery (key switch)
 4. Type 's' → wait ~10 s for all 4 inverters to show mains=6
-5. Type 'b' → blades spin at 200 RPM
+5. Type 'b' → blades spin at 5000 RPM
 6. Type '3000' → wheels spin at 3000 motor RPM (~100 wheel RPM); this is the tested on-ground operating speed
 7. Type 'x' → stop motors
 8. Type 'q' → stop streaming (safe to cut power)
