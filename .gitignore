@@ -1,0 +1,17 @@
+# PlatformIO
+firmware/arduino/.pio/
+firmware/arduino/.vscode/
+
+# Node / Expo
+software/smartmow-app/node_modules/
+software/smartmow-app/.expo/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Temp Word/Office files
+~$*
+
+# Large binary lock files
+software/smartmow-app/package-lock.json
