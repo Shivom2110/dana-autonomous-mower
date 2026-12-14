@@ -23,7 +23,7 @@ Add `-t upload` to flash. The board must be in bootloader mode (double-press the
 
 ### `giga_r1_m7_can_bench` — Interactive bench tool
 
-Used for all Phase 3 bench and hardware testing. No Wi-Fi, no ignition/E-stop logic.
+Used for all Phase 3 testing including road driving. No Wi-Fi, no ignition/E-stop logic.
 
 **Serial commands (115200 baud):**
 

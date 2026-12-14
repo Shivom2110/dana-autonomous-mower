@@ -6,7 +6,7 @@ SmartView is Dana TM4's configuration and diagnostics tool for the AC-X1 inverte
 
 ## Installing SmartView
 
-The installer zip is at `hardware/manuals/smartview/SmartView_Gsl_Installer_OEM_Rel4_11.zip`. Extract and run the setup.
+The installer zip is at `hardware/manuals/smartview/SmartView_Gsl_Installer.zip`. Extract and run the setup.
 
 Requires Windows. On Mac: use a Windows VM or the lab PC.
 

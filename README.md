@@ -10,10 +10,10 @@ This repository contains everything a new Phase 4 team needs: firmware, hardware
 
 | System | Status | Notes |
 |--------|--------|-------|
-| CANopen firmware (all 4 inverters) | **Working** | Bench-tested; all 4 inverters run simultaneously |
+| CANopen firmware (all 4 inverters) | **Working** | Tested on hardware; all 4 inverters run simultaneously, mower drives on the ground |
 | Staged 2→4→6 power-up | **Working** | Contactor closes correctly every time |
 | Handle control (both wheels) | **Working** | Left A1 → INV3, Right A0 → INV4 |
-| Blade control (both deck motors) | **Working** | INV1 + INV2 at 200 RPM bench-tested |
+| Blade control (both deck motors) | **Working** | INV1 + INV2 configured and running at correct operating RPM |
 | Wi-Fi remote control (SmartMow) | **Working** | Arduino serves HTTP API; website at smartmowwebsite.vercel.app |
 | Hardware E-stop | **Implemented** | Opens contactor; tested |
 | Drive wheel spin sensor commissioning | **Working** | INV3/INV4 encoders commissioned; mower drives on the ground |

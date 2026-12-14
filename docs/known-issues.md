@@ -1,6 +1,6 @@
 # Known Issues and Phase 4 Handoff Notes
 
-This document records every known hardware, firmware, and configuration issue at the end of Phase 3. Phase 4 should address these before putting the mower on the ground.
+This document records every known hardware, firmware, and configuration issue at the end of Phase 3. The mower drives on the ground; the items below are the remaining open work for Phase 4.
 
 ---
 
@@ -33,10 +33,8 @@ This document records every known hardware, firmware, and configuration issue at
 - **Impact:** In the bench env, this is stable. In the Wi-Fi env, the Wi-Fi stack causes bursts that overflow the CAN TX queue → fault=74 on some inverters. This was fixed for the Wi-Fi env by using 20 ms RPDO period (`TM4_RPDO_PERIOD_MS_OVERRIDE=20`).
 - **Fix for Phase 4:** If adding more CAN nodes (Jetson SYNC, ultrasonic controllers), raise the RPDO period in `tm4_config.h` or switch to 500 kbit/s CAN.
 
-### Blade speed at 200 RPM is bench-only
-- **What it is:** `TM4_DECK_RPM = 200` in `tm4_config.h` is a conservative bench test value. At 200 motor RPM the blades barely spin.
-- **Impact:** Not safe to mow at this speed. Need to determine safe/rated deck RPM for the LV-IPM-MK2 motor.
-- **Fix:** Increase `TM4_DECK_RPM` incrementally once motor specs are confirmed. Check the deck motor datasheet in `hardware/manuals/motors/`.
+### Blade speed — ✓ RESOLVED
+- **Status:** Blade RPM configured correctly in Phase 3. Both deck motors (INV1 + INV2) run at the proper operating speed.
 
 ---
 
@@ -60,6 +58,6 @@ The system architecture calls for a 1-second serial watchdog: if the Jetson stop
 - [ ] Full controller env (`giga_r1_m7`) bench-tested with ignition, E-stop, deck switch
 - [ ] E-stop confirmed to open contactor within 100 ms
 - [ ] Parking brakes (24 V) confirmed to engage when motors are stopped
-- [ ] Blade RPM validated against motor rated speed (not 200 RPM)
+- [x] Blade RPM configured correctly — completed Phase 3
 - [ ] Regen braking tested under load with DC bus voltage monitoring
 - [ ] Jetson watchdog implemented and tested
