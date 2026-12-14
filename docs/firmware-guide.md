@@ -54,7 +54,7 @@ Key fields:
 - `healthy=1` → inverter communicating and in a good state
 - `mains=6` → power ready; motor can run
 - `fault=0` → no fault (91 on INV1 is expected)
-- `rpm` → actual motor RPM (gearbox ratio ~30:1; wheel RPM = motor RPM / 30)
+- `rpm` → actual motor RPM; wheel RPM = motor RPM / 30 (gearbox ratio 30:1)
 
 ### `giga_r1_m7_web` — Wi-Fi HTTP API
 
@@ -100,7 +100,7 @@ Arduino pin assignments and handle ADC calibration. The right handle (A0) calibr
 3. Turn on battery (key switch)
 4. Type 's' → wait ~10 s for all 4 inverters to show mains=6
 5. Type 'b' → blades spin at 200 RPM
-6. Type '1500' → wheels spin at 1500 motor RPM (~50 wheel RPM, ~3 mph)
+6. Type '1500' → wheels spin at 1500 motor RPM (~50 wheel RPM)
 7. Type 'x' → stop motors
 8. Type 'q' → stop streaming (safe to cut power)
 ```
