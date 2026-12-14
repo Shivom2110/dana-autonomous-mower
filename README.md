@@ -16,7 +16,7 @@ This repository contains everything a new Phase 4 team needs: firmware, hardware
 | Blade control (both deck motors) | **Working** | INV1 + INV2 at 200 RPM bench-tested |
 | Wi-Fi remote control (SmartMow) | **Working** | Arduino serves HTTP API; website at smartmowwebsite.vercel.app |
 | Hardware E-stop | **Implemented** | Opens contactor; tested |
-| Drive wheel spin sensor commissioning | **Pending** | INV3/INV4 encoders not commissioned in SmartView — do this before ground driving |
+| Drive wheel spin sensor commissioning | **Working** | INV3/INV4 encoders commissioned; mower drives on the ground |
 | INV1 Driver Output 1 (fault=91) | **Known issue** | Hardware warning only; does not block operation |
 | Autonomy (Phase 4) | **Designed** | Parts list submitted to Dana; see `hardware/bom/` |
 

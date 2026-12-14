@@ -11,10 +11,8 @@ This document records every known hardware, firmware, and configuration issue at
 - **Impact:** None. Level=4 is a warning; it does not block motor operation. INV1 runs fine with this fault present.
 - **Fix if desired:** Wire K1-26 on INV1 to a dummy load (resistor) or disable Driver Output 1 in SmartView. Do not wire it to the contactor — that is INV2's job.
 
-### INV3/INV4 — spin sensor (encoder) not commissioned
-- **What it is:** The drive wheel inverters (INV3, INV4) have SIN/COS encoders on the ES10S motors that were never commissioned in SmartView during Phase 3.
-- **Impact:** The inverters run in sensorless mode, which works at bench RPM. At low speed or under load on the ground, sensorless control may hunt or stall. Speed accuracy is also reduced.
-- **Fix:** Commission the spin sensors before ground driving. See `docs/commissioning-guide.md` Step 3. The inverters must be at mains=6 with the wheels spinning for commissioning to succeed.
+### INV3/INV4 — spin sensor (encoder) ✓ RESOLVED
+- **Status:** Spin sensors commissioned in SmartView during Phase 3. The mower drives on the ground successfully.
 
 ### Right handle (A0) — pot needs replacement and recalibration
 - **What it is:** The right handle's 10 kΩ potentiometer has a narrow forward range (~30 counts) making forward control coarse. A replacement pot was ordered at end of Phase 3 but not installed.
@@ -57,7 +55,7 @@ The system architecture calls for a 1-second serial watchdog: if the Jetson stop
 
 ## Safety checklist before ground driving
 
-- [ ] INV3/INV4 spin sensors commissioned in SmartView
+- [x] INV3/INV4 spin sensors commissioned in SmartView — completed Phase 3
 - [ ] Right handle recalibrated after pot replacement
 - [ ] Full controller env (`giga_r1_m7`) bench-tested with ignition, E-stop, deck switch
 - [ ] E-stop confirmed to open contactor within 100 ms
