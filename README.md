@@ -133,6 +133,9 @@ See `docs/firmware-guide.md` for serial commands and what each env does.
 | Shivom V Raskar | Firmware & autonomy architecture |
 | Ayush Bandekar | Hardware & electrical integration |
 | Shaan Kagadagar | SmartMow app & testing |
+| Aryan Kadam | Electrical team |
+| Surya Narayanan | Electrical team |
+| Rakan Naser | Electrical team |
 | Dr. Meysam Haghshenas | Advisor |
 | Dr. Ashish Kharel | Senior Design coordinator |
 | Suresh Natarajan, Alayna Barrera | Dana Incorporated |
