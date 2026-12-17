@@ -1,10 +1,10 @@
 # PlatformIO
-firmware/arduino/.pio/
-firmware/arduino/.vscode/
+phase3/cse/firmware/arduino/.pio/
+phase3/cse/firmware/arduino/.vscode/
 
 # Node / Expo
-software/smartmow-app/node_modules/
-software/smartmow-app/.expo/
+phase3/cse/software/smartmow-mobile-app/node_modules/
+phase3/cse/software/smartmow-mobile-app/.expo/
 
 # macOS
 .DS_Store
@@ -14,5 +14,5 @@ software/smartmow-app/.expo/
 ~$*
 
 # Large binary lock files
-software/smartmow-app/package-lock.json
-hardware/manuals/smartview/SmartView_Gsl_Installer.zip
+phase3/cse/software/smartmow-mobile-app/package-lock.json
+phase3/ee/Smartview/SmartView_Gsl_Installer.zip
