@@ -4,7 +4,7 @@
 #include <stdint.h>
 #include <string.h>
 
-// Byte layouts from docs/can/GSL_DBC_v0.dbc (all signals Intel byte order)
+// Byte layouts from phase3/cse/software/can-tools/GSL_DBC_v0.dbc (all signals Intel byte order)
 // and the TAU Generic Slave user manual, sections 6 (Powering) and 7 (Moving).
 // Only Motor 1 is used: each AC-X1 drives one motor, RPDO3 (Motor 2) stays 0.
 namespace tm4 {
