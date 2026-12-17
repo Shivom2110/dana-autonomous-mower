@@ -67,16 +67,16 @@ dana-mower-complete/
 │   │   │   └── arduino/
 │   │   │       ├── src/             All source files
 │   │   │       └── platformio.ini   Three build envs: bench, web, full controller
+│   │   ├── images/                  Team photos and Dec 14 test videos
+│   │   ├── presentations/           Phase 3 final presentation, poster, sponsor meeting slides
+│   │   ├── reports/                 Final report, Gantt chart, task tracker, weekly reports
 │   │   ├── software/
 │   │   │   ├── can-tools/           DBC file (GSL_DBC_v0.dbc), MATLAB debug script
 │   │   │   ├── python-scripts/      Python CAN test scripts (requires python-can)
 │   │   │   └── smartmow-mobile-app/ React Native mobile app (Expo)
 │   │   └── testing/                 Unit test matrices, bench test videos
 │   │
-│   ├── cad/                         Phase 3 SolidWorks parts (inverter plate, battery plate, etc.)
-│   ├── images/                      Team photos and Dec 14 test videos
-│   ├── presentations/               DANA team Phase 3 final presentation, MVP, Expo poster
-│   └── reports/                     General team reports, Gantt chart, task tracker (+ weekly/)
+│   └── cad/                         Phase 3 SolidWorks parts (inverter plate, battery plate, etc.)
 │
 └── hardware/                        Shared hardware resources (all phases)
     ├── manuals/
