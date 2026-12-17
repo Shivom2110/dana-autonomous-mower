@@ -54,7 +54,9 @@ dana-mower-complete/
 │   │   ├── Test Videos/             Blade spin tests, directional test videos
 │   │   ├── Weekly Reports/          12 weekly EE team status reports
 │   │   ├── images/                  3rd Place Certificate, Lawnmower Image
-│   │   └── EE Senior Design 2 Final.pptx
+│   │   ├── EE Senior Design 2 Final.pptx
+│   │   ├── EE Senior Design 2 Final 1.pptx
+│   │   └── EE-Final Techincal Report.pdf
 │   │
 │   ├── cse/                         CSE team work
 │   │   ├── docs/                    Firmware guides, CAN node map, pin map, known issues

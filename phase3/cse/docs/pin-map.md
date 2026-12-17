@@ -35,7 +35,7 @@
 
 ## Handle pot ADC calibration (Phase 3 measured values)
 
-These are in `firmware/arduino/src/pins.h`. Recalibrate with the `d` command in bench tool.
+These are in `phase3/cse/firmware/arduino/src/pins.h`. Recalibrate with the `d` command in bench tool.
 
 | Parameter | Left handle (A1) | Right handle (A0) |
 |-----------|-----------------|------------------|

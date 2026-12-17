@@ -1,12 +1,12 @@
 # SmartView and CAN Emulator Quick Reference
 
-SmartView is Dana TM4's configuration and diagnostics tool for the AC-X1 inverters. This guide covers what Phase 3 needed most — for full details see the PDF manuals in `hardware/manuals/smartview/`.
+SmartView is Dana TM4's configuration and diagnostics tool for the AC-X1 inverters. This guide covers what Phase 3 needed most — for full details see the PDF manuals in `phase3/ee/Smartview/`.
 
 ---
 
 ## Installing SmartView
 
-The installer zip is at `hardware/manuals/smartview/SmartView_Gsl_Installer.zip`. Extract and run the setup.
+The installer zip is at `phase3/ee/Smartview/SmartView_Gsl_Installer.zip`. Extract and run the setup.
 
 Requires Windows. On Mac: use a Windows VM or the lab PC.
 
@@ -16,7 +16,7 @@ Requires Windows. On Mac: use a Windows VM or the lab PC.
 
 **USB (easiest for configuration):** Connect a USB-B cable from the inverter's front USB port to the laptop. SmartView auto-detects.
 
-**CAN adapter:** Use a PEAK PCAN-USB or similar adapter. Set baud rate to 250 kbit/s. The DBC file for decoding CAN traffic is at `software/can-tools/GSL_DBC_v0.dbc`.
+**CAN adapter:** Use a PEAK PCAN-USB or similar adapter. Set baud rate to 250 kbit/s. The DBC file for decoding CAN traffic is at `phase3/cse/software/can-tools/GSL_DBC_v0.dbc`.
 
 ---
 
@@ -62,12 +62,12 @@ SmartView → Monitor → Oscilloscope lets you watch RPM, DC bus voltage, torqu
 
 ## CAN emulator / bus analyzer
 
-Jens provided a MATLAB script `software/can-tools/debugCAN.m` and the DBC file `software/can-tools/GSL_DBC_v0.dbc`. These decode raw CAN frames into human-readable fields using a PEAK PCAN-USB adapter.
+Jens provided a MATLAB script `phase3/cse/software/can-tools/debugCAN.m` and the DBC file `phase3/cse/software/can-tools/GSL_DBC_v0.dbc`. These decode raw CAN frames into human-readable fields using a PEAK PCAN-USB adapter.
 
 For Python-based capture:
 ```bash
 pip install python-can
-python software/python-scripts/debugCAN_python_can.py
+python phase3/cse/software/python-scripts/debugCAN_python_can.py
 ```
 
 This logs all CAN traffic to stdout. Useful when inverters are reporting faults that don't show up in SmartView.
@@ -88,7 +88,7 @@ This logs all CAN traffic to stdout. Useful when inverters are reporting faults 
 
 ## Clone file details
 
-The `.clon` files in `hardware/clone-files/` are full inverter configuration snapshots. Loading one restores every parameter (CAN IDs, motor type, control limits, PDO mapping) to the Phase 3 working state.
+The `.clon` files in `phase3/ee/Clone files/` are full inverter configuration snapshots. Loading one restores every parameter (CAN IDs, motor type, control limits, PDO mapping) to the Phase 3 working state.
 
 **When to reload:**
 - After a factory reset

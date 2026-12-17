@@ -12,7 +12,7 @@
 Firmware uses [PlatformIO](https://platformio.org/). Install the PlatformIO IDE extension for VS Code or use the CLI.
 
 ```bash
-cd firmware/arduino
+cd phase3/cse/firmware/arduino
 pio run -e giga_r1_m7_can_bench    # bench tool (see below)
 pio run -e giga_r1_m7_web          # Wi-Fi HTTP API
 ```
@@ -84,11 +84,11 @@ Reads ignition (D2), E-stop (D3), deck switch (D4), and both handle pots (A0/A1)
 
 ## Key configuration files
 
-### `firmware/arduino/src/tm4_config.h`
+### `phase3/cse/firmware/arduino/src/tm4_config.h`
 
 Defines the inverter network. CAN node IDs, RPDO/TPDO addresses, motor roles, and direction signs. **If you change inverter Slave IDs in SmartView, update this file to match.**
 
-### `firmware/arduino/src/pins.h`
+### `phase3/cse/firmware/arduino/src/pins.h`
 
 Arduino pin assignments and handle ADC calibration. The right handle (A0) calibration constants are placeholders — recalibrate with the `d` command and a known neutral position before testing handle control.
 

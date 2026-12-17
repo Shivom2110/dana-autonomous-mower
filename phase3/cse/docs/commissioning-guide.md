@@ -6,7 +6,7 @@ This documents the exact steps used in Phase 3 to commission all four TM4 AC-X1 
 
 ## Prerequisites
 
-- SmartView installed (installer in `hardware/manuals/smartview/`)
+- SmartView installed (installer in `phase3/ee/Smartview/`)
 - USB cable connected directly to the inverter's USB port (not through a hub)
 - Arduino firmware running and streaming RPDOs (type `s` in bench serial monitor)
 - Main contactor closed (dc bus at ~52 V showing on inverter)
@@ -16,7 +16,7 @@ This documents the exact steps used in Phase 3 to commission all four TM4 AC-X1 
 ## Step 1: Load clone file
 
 1. Open SmartView → File → Open Configuration
-2. Select the matching `.clon` file from `hardware/clone-files/`
+2. Select the matching `.clon` file from `phase3/ee/Clone files/`
 3. Click **Write to device**
 4. Power-cycle the inverter (key switch off → wait 5 s → on)
 
@@ -68,7 +68,7 @@ After commissioning:
 - INV3 (left wheel): negative RPM command in firmware = forward (direction = -1 in `tm4_config.h`)
 - INV4 (right wheel): positive RPM command in firmware = forward (direction = +1)
 
-If a motor spins backward, change the `direction` field in `firmware/arduino/src/tm4_config.h` (+1 or -1) and reflash. Do not change motor wiring.
+If a motor spins backward, change the `direction` field in `phase3/cse/firmware/arduino/src/tm4_config.h` (+1 or -1) and reflash. Do not change motor wiring.
 
 ---
 
@@ -82,7 +82,7 @@ On INV2, Driver Output 1 is wired to the main contactor KM1 — this is intentio
 
 ## Fault code reference
 
-See `hardware/manuals/smartview/DanaTM4Arz_FaultList_*.pdf` for the complete list. Most common faults in Phase 3:
+See `phase3/ee/Smartview/DanaTM4Arz_FaultList_*.pdf` for the complete list. Most common faults in Phase 3:
 
 | Code | Name | Cause | Fix |
 |------|------|-------|-----|

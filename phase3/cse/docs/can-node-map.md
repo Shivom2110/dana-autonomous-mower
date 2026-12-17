@@ -73,4 +73,4 @@ The Arduino sends the staged sequence: request 2 → wait → request 4 → wait
 | 0x000 | [0x82, 0x00] | Reset Communication (all nodes) |
 | 0x000 | [0x01, nodeId] | Start node |
 
-The Arduino firmware implements `Tm4Can::resetNode(nodeId)` for targeted per-inverter resets without disrupting the RPDO stream. See `firmware/arduino/src/tm4_can.h`.
+The Arduino firmware implements `Tm4Can::resetNode(nodeId)` for targeted per-inverter resets without disrupting the RPDO stream. See `phase3/cse/firmware/arduino/src/tm4_can.h`.
